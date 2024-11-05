@@ -25,7 +25,7 @@ Already Made
 * :blue_square: Remote Weapon Stations(Foran)
 * :white_check_mark: JDAM-ER
 * :blue_square: Harpoon RGM-84 (Dunamoose)
-* :orange_square: MBDC MCdN(Euro Tomahawk)
+* :orange_square: MBDA MCdN(Euro Tomahawk)
 * :white_check_mark: Snoop-R Radar(SMARTS replacement Sea Giraffe)
 * :blue_square: Nuclear Generator (MiffedStarfish)
 * :orange_square: Low Profile Camera
@@ -42,5 +42,5 @@ Already Made
 * :black_large_square: IRST Spinny pod
 * :black_large_square: Hypersonic(Sn4G)
 * :black_large_square: KF51 / Abrams X
-* :black_large_square: GBU-39
+* :black_large_square: GBU-39 SDgB
 * :red_square: Starstreak

@@ -2,16 +2,16 @@
 
 Already Made
 * :white_check_mark: Small Smoke Dispenser
-* :white_check_mark: Neolidas Microwave Turret
-* :white_check_mark: Esperieye AEW&C radar(Erieeye)
-* :white_check_mark: SIMPSON Bubble Radar
-* :white_check_mark: SNOOP 7 AESA Panels
+* :white_check_mark: Neolidas Microwave Turret (MiffedStarfish)
+* :white_check_mark: Esperieye AEW&C radar(Erieeye) (MiffedStarfish)
+* :white_check_mark: SIMPSON Bubble Radar (MiffedStarfish)
+* :white_check_mark: SNOOP 7 AESA Panels (MiffedStarfish)
 * :white_check_mark: KF41 Lynx
-* :white_check_mark: 57mm 
+* :white_check_mark: 57mm (MiffedStarfish)
 * :white_check_mark: 40mm Bofors
-* :white_check_mark: 127mm Mk45
+* :white_check_mark: 127mm Mk45 (MiffedStarfish)
 * :white_check_mark: 76mm Oto Melara
-* :white_check_mark: 155mm AGS
+* :white_check_mark: 155mm AGS (MiffedStarfish)
 * :white_check_mark: Mk141 Launch Tube
 * :white_check_mark: CUDA
 * :blue_square: Turbine Generator (MiffedStarfish)

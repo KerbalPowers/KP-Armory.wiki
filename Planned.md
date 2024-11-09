@@ -1,6 +1,5 @@
 :white_check_mark: Complete | :blue_square: In Progress[Other Maker] | :yellow_square: Texture in Progress | :orange_square: Mesh in Progress| :red_square: No Longer Planned | :black_large_square: Not Started
 
-Already Made
 * :white_check_mark: Small Smoke Dispenser
 * :white_check_mark: [MiffedStarfish] Neolidas Microwave Turret
 * :white_check_mark: [MiffedStarfish] Esperieye AEW&C radar(Erieeye)

@@ -40,4 +40,5 @@
 * :black_large_square: Hypersonic(Sn4G)
 * :black_large_square: KF51 / Abrams X
 * :black_large_square: GBU-39 SDgB
+* :black_large_square: Paveway
 * :red_square: Starstreak

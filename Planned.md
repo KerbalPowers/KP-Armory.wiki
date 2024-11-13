@@ -26,7 +26,7 @@
 * :orange_square: MBDA MCdN(Euro Tomahawk)
 * :white_check_mark: Snoop-R Radar(SMARTS replacement Sea Giraffe)
 * :orange_square: Low Profile Camera
-* :orange_square: SUU-14x Bomblet Dispenser(make it futur-y)
+* 🟨 SUU-14x Bomblet Dispenser(make it futur-y)
 * :orange_square: Raytheon Coyote (Low-Slow RIM)
 * :orange_square: Ballistics (GMLRS/Himars/Next Gen)
 * :blue_square: [ChaoticProtocol] R7 Flogger Remesh

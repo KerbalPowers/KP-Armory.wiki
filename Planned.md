@@ -18,15 +18,15 @@
 * :white_check_mark: Hellfire (Slapchop) & Remesh
 * :white_check_mark: AIM120 Remesh
 * :white_check_mark: Meteor
-* :white_check_mark: GBU-69/SPEAR-3 Glide
-* :white_check_mark: ASRAAM
+* ✅ GBU-69/SPEAR-3 Glide
+* ✅  ASRAAM
 * :blue_square: [Foran] Remote Weapon Stations
 * :white_check_mark: JDAM-ER
 * :blue_square: [Dunamoose] Harpoon RGM-84 
 * :orange_square: MBDA MCdN(Euro Tomahawk)
 * :white_check_mark: Snoop-R Radar(SMARTS replacement Sea Giraffe)
 * :orange_square: Low Profile Camera
-* 🟨 SUU-14x Bomblet Dispenser(make it futur-y)
+* ✅ SUU-14x Bomblet Dispenser(make it futur-y)
 * :orange_square: Raytheon Coyote (Low-Slow RIM)
 * :orange_square: Ballistics (GMLRS/Himars/Next Gen)
 * :blue_square: [ChaoticProtocol] R7 Flogger Remesh

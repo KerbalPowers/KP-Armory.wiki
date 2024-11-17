@@ -20,6 +20,7 @@
 * :white_check_mark: Meteor
 * ✅ GBU-69/SPEAR-3 Glide
 * ✅  ASRAAM
+* :orange_square: Raytheon Coyote (Low-Slow RIM)
 * :blue_square: [Foran] Remote Weapon Stations
 * :white_check_mark: JDAM-ER
 * :blue_square: [Dunamoose] Harpoon RGM-84 
@@ -27,7 +28,6 @@
 * :white_check_mark: Snoop-R Radar(SMARTS replacement Sea Giraffe)
 * :orange_square: Low Profile Camera
 * ✅ SUU-14x Bomblet Dispenser(make it futur-y)
-* :orange_square: Raytheon Coyote (Low-Slow RIM)
 * :orange_square: Ballistics (GMLRS/Himars/Next Gen)
 * :blue_square: [ChaoticProtocol] R7 Flogger Remesh
 * :white_check_mark: AIM-54 Remesh

@@ -32,7 +32,7 @@
 * 🟦  [ChaoticProtocol] R7 Flogger Remesh
 * ✅ AIM-54 Remesh
 * 🟧 Teton Battleship Gun
-* ⬛ 20mm naval gun
+* 🟧 20mm naval gun
 * ⬛ 200(or 105)mm Gun (OTO 127mm)
 * ⬛ APAR Locking Panel Replacement
 * ⬛ STIR Locking Turret Replacement

@@ -1,4 +1,4 @@
-:white_check_mark: Complete | :blue_square: In Progress[Other Maker] | :yellow_square: Texture in Progress | :orange_square: Mesh in Progress| :red_square: No Longer Planned | ⬜ Definite | ⬛  Maybe
+:white_check_mark: Complete | :blue_square: In Progress[Other Maker] | :yellow_square: Texture in Progress | :orange_square: Mesh in Progress | :red_square: No Longer Planned | ⬜ Definite | ⬛  Maybe
 
 * ✅ Small Smoke Dispenser
 * ✅ [MiffedStarfish] Neolidas Microwave Turret

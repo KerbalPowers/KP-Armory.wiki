@@ -1,4 +1,4 @@
-:white_check_mark: Complete | :blue_square: In Progress[Other Maker] | :yellow_square: Texture in Progress | :orange_square: Mesh in Progress| :red_square: No Longer Planned | :black_large_square: Not Started
+:white_check_mark: Complete | :blue_square: In Progress[Other Maker] | :yellow_square: Texture in Progress | :orange_square: Mesh in Progress| :red_square: No Longer Planned | ⬜ Definite | ⬛  Maybe
 
 * ✅ Small Smoke Dispenser
 * ✅ [MiffedStarfish] Neolidas Microwave Turret
@@ -32,13 +32,14 @@
 * 🟦  [ChaoticProtocol] R7 Flogger Remesh
 * ✅ AIM-54 Remesh
 * 🟧 Teton Battleship Gun
-* 🟧 20mm naval gun
+* ⬜  20mm naval gun
 * ⬛ 200(or 105)mm Gun (OTO 127mm)
-* ⬛ APAR Locking Panel Replacement
-* ⬛ STIR Locking Turret Replacement
+* ⬜ APAR Locking Panel Replacement
+* ⬜ STIR Locking Turret Replacement
 * ⬛ IRST Spinny pod
 * ⬛ Hypersonic(Sn4G)
 * ⬛ KF51 / Abrams X
 * ⬛ GBU-39 SDgB
-* ⬛  Paveway
-* 🟥  Starstreak
+* ⬛ Paveway
+* ⬛ SeaVenom
+* 🟥 Starstreak

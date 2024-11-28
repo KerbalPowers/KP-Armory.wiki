@@ -28,7 +28,7 @@
 * ✅  Snoop-R Radar(SMARTS replacement Sea Giraffe)
 * 🟧 Low Profile Camera
 * ✅ SUU-14x Bomblet Dispenser(make it futur-y)
-* 🟧 Ballistics (GMLRS/Himars/Next Gen)
+* 🟨  Ballistics (GMLRS/Himars/Next Gen)
 * 🟦  [ChaoticProtocol] R7 Flogger Remesh
 * ✅ AIM-54 Remesh
 * 🟧 Teton Battleship Gun

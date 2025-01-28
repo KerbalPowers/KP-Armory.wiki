@@ -13,26 +13,25 @@
 * ✅ [MiffedStarfish] 155mm AGS
 * ✅ Mk141 Launch Tube
 * ✅ CUDA
-* ✅  Type-12/TAURUS/SCALP
-* ✅  Brimstone
-* ✅  Hellfire (Slapchop) & Remesh
-* ✅  AIM120 Remesh
-* ✅  Meteor
+* ✅ Type-12/TAURUS/SCALP
+* ✅ Brimstone
+* ✅ Hellfire (Slapchop) & Remesh
+* ✅ AIM120 Remesh
+* ✅ Meteor
 * ✅ GBU-69/SPEAR-3 Glide
-* ✅  ASRAAM
+* ✅ ASRAAM
 * 🟧 Raytheon Coyote (Low-Slow RIM)
 * 🟦 [Foran] Remote Weapon Stations
 * ✅ JDAM-ER
-* 🟦 [Dunamoose] Harpoon RGM-84 
 * 🟧 MBDA MCdN(Euro Tomahawk)
-* ✅  Snoop-R Radar(SMARTS replacement Sea Giraffe)
+* ✅ Snoop-R Radar(SMARTS replacement Sea Giraffe)
 * 🟧 Low Profile Camera
 * ✅ SUU-14x Bomblet Dispenser(make it futur-y)
-* 🟨  Ballistics (GMLRS/Himars/Next Gen)
-* 🟦  [ChaoticProtocol] R7 Flogger Remesh
+* 🟨 Ballistics (GMLRS/Himars/Next Gen)
+* 🟦 [ChaoticProtocol] R7 Flogger Remesh
 * ✅ AIM-54 Remesh
 * 🟧 Teton Battleship Gun
-* ⬜  20mm naval gun
+* ⬜ 20mm naval gun
 * ⬛ 200(or 105)mm Gun (OTO 127mm)
 * ⬜ APAR Locking Panel Replacement
 * ⬜ STIR Locking Turret Replacement

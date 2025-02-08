@@ -1,4 +1,6 @@
-✅ Complete | 🟦 In Progress[Other Maker] | 🟨 Texture in Progress | 🟧 Mesh in Progress | 🟥 No Longer Planned | ⬜ Definite | ⬛  Maybe
+✅ Complete | 🟦 In Progress[Other Maker] | 🟨 Texture in Progress | 🟧 Mesh in Progress
+
+🟥 No Longer Planned | ⬜ Definite | ⬛  Maybe
 
 :camera: Targeting Update | :shield: Armored Warfare Update | :rocket: Surface-Launch Update
 

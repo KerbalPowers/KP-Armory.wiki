@@ -1,6 +1,6 @@
 ✅ Complete | 🟦 In Progress[Other Maker] | 🟨 Texture in Progress | 🟧 Mesh in Progress | 🟥 No Longer Planned | ⬜ Definite | ⬛  Maybe
 
-[Targeting Update] | | 🚀 Surface-Launch Update
+:camera: Targeting Update | :shield: Armored Warfare Update | :rocket: Surface-Launch Update
 
 * ✅ Small Smoke Dispenser
 * ✅ [MiffedStarfish] Neolidas Microwave Turret
@@ -22,25 +22,25 @@
 * ✅ Meteor
 * ✅ GBU-69/SPEAR-3 Glide
 * ✅ ASRAAM
-* 🟧 Raytheon Coyote (Low-Slow RIM) 🚀
+* 🟧 Raytheon Coyote (Low-Slow RIM) :rocket:
 * 🟦 [Foran] Remote Weapon Stations
 * ✅ JDAM-ER
-* 🟧 MBDA MCdN(Euro Tomahawk)🚀
+* 🟧 MBDA MCdN(Euro Tomahawk) :rocket:
 * ✅ Snoop-R Radar(SMARTS replacement Sea Giraffe)
 * 🟧 [Targeting Update] Low Profile Camera :camera:
 * ✅ SUU-14x Bomblet Dispenser(make it futur-y)
-* 🟨 Ballistics (GMLRS/Himars/Next Gen)🚀
+* 🟨 Ballistics (GMLRS/Himars/Next Gen) :rocket: 
 * ✅ [ChaoticProtocol] R7 Flogger Remesh
 * ✅ AIM-54 Remesh
 * 🟧 Teton Battleship Gun
-* ⬜ 20mm naval gun
-* ⬛ 200(or 105)mm Gun (OTO 127mm)
-* ⬜ [Targeting Update] APAR Locking Panel Replacement
-* ⬜ [Targeting Update] STIR Locking Turret Replacement
-* ⬛ [Surface-Launch Update] IRIS-T(SAM)
-* ⬛ IRST Spinny pod
+* ⬜ 20mm naval gun :shield:
+* ⬛ 200(or 105)mm Gun (OTO 127mm) :shield:
+* ⬜ APAR Locking Panel Replacement :camera:
+* ⬜ STIR Locking Turret Replacement :camera:
+* ⬛ IRIS-T(SAM) :rocket:
+* ⬛ IRST Spinny pod :camera:
 * ⬛ Hypersonic(Sn4G)
-* 🟦 [SuperhappySquid] KF51 / Abrams X
+* 🟦 [SuperhappySquid] KF51 / Abrams X :shield:
 * ⬛ GBU-39 SDgB
 * ⬛ Paveway
 * ⬛ SeaVenom

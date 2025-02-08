@@ -1,4 +1,6 @@
-:white_check_mark: Complete | :blue_square: In Progress[Other Maker] | :yellow_square: Texture in Progress | :orange_square: Mesh in Progress | :red_square: No Longer Planned | ⬜ Definite | ⬛  Maybe
+✅ Complete | 🟦 In Progress[Other Maker] | 🟨 Texture in Progress | 🟧 Mesh in Progress | 🟥 No Longer Planned | ⬜ Definite | ⬛  Maybe
+
+[Targeting Update] | | 🚀 Surface-Launch Update
 
 * ✅ Small Smoke Dispenser
 * ✅ [MiffedStarfish] Neolidas Microwave Turret
@@ -20,14 +22,14 @@
 * ✅ Meteor
 * ✅ GBU-69/SPEAR-3 Glide
 * ✅ ASRAAM
-* 🟧 [Surface-Launch Update] Raytheon Coyote (Low-Slow RIM)
+* 🟧 Raytheon Coyote (Low-Slow RIM) 🚀
 * 🟦 [Foran] Remote Weapon Stations
 * ✅ JDAM-ER
-* 🟧 [Surface-Launch Update] MBDA MCdN(Euro Tomahawk)
+* 🟧 MBDA MCdN(Euro Tomahawk)🚀
 * ✅ Snoop-R Radar(SMARTS replacement Sea Giraffe)
-* 🟧 [Targeting Update] Low Profile Camera
+* 🟧 [Targeting Update] Low Profile Camera :camera:
 * ✅ SUU-14x Bomblet Dispenser(make it futur-y)
-* 🟨 [Surface-Launch Update] Ballistics (GMLRS/Himars/Next Gen)
+* 🟨 Ballistics (GMLRS/Himars/Next Gen)🚀
 * ✅ [ChaoticProtocol] R7 Flogger Remesh
 * ✅ AIM-54 Remesh
 * 🟧 Teton Battleship Gun
@@ -36,9 +38,9 @@
 * ⬜ [Targeting Update] APAR Locking Panel Replacement
 * ⬜ [Targeting Update] STIR Locking Turret Replacement
 * ⬛ [Surface-Launch Update] IRIS-T(SAM)
-* ⬛ [Targeting Update] IRST Spinny pod
+* ⬛ IRST Spinny pod
 * ⬛ Hypersonic(Sn4G)
-* ⬛ KF51 / Abrams X
+* 🟦 [SuperhappySquid] KF51 / Abrams X
 * ⬛ GBU-39 SDgB
 * ⬛ Paveway
 * ⬛ SeaVenom

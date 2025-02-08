@@ -28,7 +28,7 @@
 * 🟧 [Targeting Update] Low Profile Camera
 * ✅ SUU-14x Bomblet Dispenser(make it futur-y)
 * 🟨 [Surface-Launch Update] Ballistics (GMLRS/Himars/Next Gen)
-* 🟦 [ChaoticProtocol] R7 Flogger Remesh
+* ✅ [ChaoticProtocol] R7 Flogger Remesh
 * ✅ AIM-54 Remesh
 * 🟧 Teton Battleship Gun
 * ⬜ 20mm naval gun

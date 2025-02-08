@@ -34,7 +34,6 @@
 * 🟨 Ballistics (GMLRS/Himars/Next Gen) :rocket: 
 * ✅ [ChaoticProtocol] R7 Flogger Remesh
 * ✅ AIM-54 Remesh
-* 🟧 Teton Battleship Gun
 * 🟦 [SuperhappySquid] KF51 / Abrams X :shield:
 * ⬜ 20mm naval gun :shield:
 * ⬛ 200(or 105)mm Gun (OTO 127mm) :shield:
@@ -46,4 +45,5 @@
 * ⬛ GBU-39 SDgB
 * ⬛ Paveway
 * ⬛ SeaVenom
+* 🟧 Teton Battleship Gun
 * 🟥 Starstreak

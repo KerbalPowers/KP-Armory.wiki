@@ -29,7 +29,7 @@
 * ✅ JDAM-ER
 * 🟧 MBDA MCdN(Euro Tomahawk) :rocket:
 * ✅ Snoop-R Radar(SMARTS replacement Sea Giraffe)
-* 🟧 [Targeting Update] Low Profile Camera :camera:
+* 🟧 OATS Low Profile Camera :camera:
 * ✅ SUU-14x Bomblet Dispenser(make it futur-y)
 * 🟨 Ballistics (GMLRS/Himars/Next Gen) :rocket: 
 * ✅ [ChaoticProtocol] R7 Flogger Remesh

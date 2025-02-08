@@ -23,7 +23,7 @@
 * ✅ GBU-69/SPEAR-3 Glide
 * ✅ ASRAAM
 * 🟧 Raytheon Coyote (Low-Slow RIM) :rocket:
-* 🟦 [Foran] Remote Weapon Stations
+* 🟦 [Foran] Remote Weapon Stations :shield:
 * ✅ JDAM-ER
 * 🟧 MBDA MCdN(Euro Tomahawk) :rocket:
 * ✅ Snoop-R Radar(SMARTS replacement Sea Giraffe)
@@ -33,6 +33,7 @@
 * ✅ [ChaoticProtocol] R7 Flogger Remesh
 * ✅ AIM-54 Remesh
 * 🟧 Teton Battleship Gun
+* 🟦 [SuperhappySquid] KF51 / Abrams X :shield:
 * ⬜ 20mm naval gun :shield:
 * ⬛ 200(or 105)mm Gun (OTO 127mm) :shield:
 * ⬜ APAR Locking Panel Replacement :camera:
@@ -40,7 +41,6 @@
 * ⬛ IRIS-T(SAM) :rocket:
 * ⬛ IRST Spinny pod :camera:
 * ⬛ Hypersonic(Sn4G)
-* 🟦 [SuperhappySquid] KF51 / Abrams X :shield:
 * ⬛ GBU-39 SDgB
 * ⬛ Paveway
 * ⬛ SeaVenom

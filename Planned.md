@@ -24,23 +24,23 @@
 * ✅ Meteor
 * ✅ GBU-69/SPEAR-3 Glide
 * ✅ ASRAAM
-* 🟧 Raytheon Coyote (Low-Slow RIM) :rocket:
-* 🟦 [Foran] Remote Weapon Stations :shield:
 * ✅ JDAM-ER
-* 🟧 MBDA MCdN(Euro Tomahawk) :rocket:
-* ✅ Snoop-R Radar(SMARTS replacement Sea Giraffe)
-* 🟧 OATS Low Profile Camera :camera:
+* ✅ Snoop-R Radar (SMARTS replacement)
 * ✅ SUU-14x Bomblet Dispenser(make it futur-y)
-* 🟨 Ballistics (GMLRS/Himars/Next Gen) :rocket: 
 * ✅ [ChaoticProtocol] R7 Flogger Remesh
 * ✅ AIM-54 Remesh
+* 🟨 Ballistics (GMLRS/Himars/Next Gen) :rocket: 
+* 🟧 Raytheon Coyote (Low-Slow RIM) :rocket:
+* 🟧 MBDA MCdN(Euro Tomahawk) :rocket:
+* ⬛ IRIS-T(SAM) :rocket:
 * 🟦 [SuperhappySquid] KF51 / Abrams X :shield:
 * ⬜ 20mm naval gun :shield:
 * ⬛ 200(or 105)mm Gun (OTO 127mm) :shield:
+* 🟦 [Foran] Remote Weapon Stations :shield:
+* 🟧 OATS Low Profile Camera :camera:
+* ⬛ IRST Spinny pod :camera:
 * ⬜ APAR Locking Panel Replacement :camera:
 * ⬜ STIR Locking Turret Replacement :camera:
-* ⬛ IRIS-T(SAM) :rocket:
-* ⬛ IRST Spinny pod :camera:
 * ⬛ Hypersonic(Sn4G)
 * ⬛ GBU-39 SDgB
 * ⬛ Paveway

@@ -2,7 +2,7 @@
 
 🟥 No Longer Planned | ⬜ Definite | ⬛  Maybe
 
-:camera: Targeting Update | :shield: Armored Warfare Update | :rocket: Surface-Launch Update
+:camera: Targeting Update | :shield: Armored Warfare Update | :rocket: Surface-Launch Update | :bomb: Bombing Update
 
 * ✅ Small Smoke Dispenser
 * ✅ [MiffedStarfish] Neolidas Microwave Turret
@@ -41,9 +41,10 @@
 * ⬛ IRST Spinny pod :camera:
 * ⬜ APAR Locking Panel Replacement :camera:
 * ⬜ STIR Locking Turret Replacement :camera:
+* ⬛ GBU-39 (SDgB) :bomb: 
+* ⬛ GBU-24 Paveway III (Heatseeker) :bomb: 
+* ⬛ GBU-28 (Bunker Buster) :bomb:  
 * ⬛ Hypersonic(Sn4G)
-* ⬛ GBU-39 SDgB
-* ⬛ Paveway
 * ⬛ SeaVenom
 * 🟧 Teton Battleship Gun
 * 🟥 Starstreak

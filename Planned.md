@@ -46,7 +46,7 @@
 * ⬜ Raymar Naval Radar Bar :camera:
 * ⬜ Raymar Naval Radar Mushroom :camera:
 * ⬜ SPQ-9 Radome :camera:
-* ⬛ MR-123 fire-control radar :camera:
+* ⬛ MR-123 fire-control radar (Better in DunaMoose Cold-War mod) :camera:
 * ⬛ GBU-39 (SDgB) :bomb: 
 * ⬛ GBU-24 Paveway III (Heatseeker) :bomb: 
 * ⬛ GBU-28 (Bunker Buster) :bomb:  

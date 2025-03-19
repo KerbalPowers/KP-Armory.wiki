@@ -49,10 +49,10 @@
 * ⬛ MR-123 fire-control radar (Better in DunaMoose Cold-War mod) :camera:
 * ⬛ GBU-39 (SDgB) :bomb: 
 * ⬛ GBU-24 Paveway III (Heatseeker) :bomb: 
-* ⬛ GBU-28 (Bunker Buster) :bomb:  
+* 🟦 [Milik] GBU-28 (Bunker Buster) :bomb:  
 * 🟦 [Milik] Hypersonic(Sn4G)
 * ⬛ SeaVenom
-* ⬛ Northop SiAW 
+* 🟦 [Milik] Northop SiAW 
 * 🟦 [SuperhappySquid] Battleship-Style Gun
 * 🟥 Joint Strike Missile Angularised-Cross
 * 🟥 Starstreak

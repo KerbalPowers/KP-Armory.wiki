@@ -53,7 +53,7 @@
 * 🟦 [Milik] Hypersonic(Sn4G)
 * ⬛ SeaVenom
 * ⬛ Taurus
-* 🟨 Northop SiAW 
+* 🟨 Northrop SiAW 
 * 🟦 [SuperhappySquid] Battleship-Style Gun
 * 🟥 Joint Strike Missile Angularised-Cross
 * 🟥 Starstreak

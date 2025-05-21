@@ -52,6 +52,7 @@
 * 🟦 [Milik] GBU-28 (Bunker Buster) :bomb:  
 * 🟦 [Milik] Hypersonic(Sn4G)
 * ⬛ SeaVenom
+* ⬛ Taurus
 * 🟦 [Milik] Northop SiAW 
 * 🟦 [SuperhappySquid] Battleship-Style Gun
 * 🟥 Joint Strike Missile Angularised-Cross

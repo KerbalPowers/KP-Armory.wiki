@@ -29,7 +29,7 @@
 * ✅ SUU-14x Bomblet Dispenser(make it futur-y)
 * ✅ [ChaoticProtocol] R7 Flogger Remesh
 * ✅ AIM-54 Remesh
-* 🟨 Ballistics (GMLRS/Himars/Next Gen) :rocket: 
+* ✅ Ballistics (GMLRS/Himars/Next Gen) :rocket: 
 * 🟧 Raytheon Coyote (Low-Slow RIM) :rocket:
 * 🟧 MBDA MCdN(Euro Tomahawk) :rocket:
 * ⬛ IRIS-T(SAM) :rocket:

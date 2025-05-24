@@ -26,19 +26,20 @@
 * ✅ ASRAAM
 * ✅ JDAM-ER
 * ✅ Snoop-R Radar (SMARTS replacement)
-* ✅ SUU-14x Bomblet Dispenser(make it futur-y)
+* ✅ SUU-14x Bomblet Dispenser
 * ✅ [ChaoticProtocol] R7 Flogger Remesh
 * ✅ AIM-54 Remesh
-* ✅ Ballistics (GMLRS/Himars/Next Gen) :rocket: 
+* ✅ Ballistics (GMLRS/HIMARS/PRSM) :rocket: 
 * 🟧 Raytheon Coyote (Low-Slow RIM) :rocket:
 * 🟧 MBDA MCdN(Euro Tomahawk) :rocket:
 * ⬛ IRIS-T(SAM) :rocket:
-* ⬜ KF51 / Abrams X :shield:
+* ⬜ KF51/Abrams X :shield:
 * ⬜ 20mm naval gun :shield:
 * ⬛ 200(or 105)mm Gun (OTO 127mm) :shield:
 * 🟦 [Foran] Remote Weapon Stations :shield:
 * ⬛ AMOS/M113 Mortar (No BD code support) :shield:
 * ⬛ Archer SPG (No BD code support) :shield:
+* ⬛ 40mm Grenade Launcher :shield:
 * 🟧 OATS Low Profile Camera :camera:
 * ⬛ IRST Spinny pod :camera:
 * ⬜ APAR Locking Panel Replacement :camera:
@@ -48,8 +49,8 @@
 * ⬜ SPQ-9 Radome :camera:
 * ⬛ MR-123 fire-control radar (Better in DunaMoose Cold-War mod) :camera:
 * ⬛ GBU-39 (SDgB) :bomb: 
-* ⬛ GBU-24 Paveway III (Heatseeker) :bomb: 
-* 🟦 [Milik] GBU-28 (Bunker Buster) :bomb:  
+* ⬛ GBU-24 Paveway II :bomb: 
+* 🟦 [Milik] GBU-28 Paveway III (Bunker Buster) :bomb:  
 * 🟦 [Milik] Hypersonic(Sn4G)
 * ⬛ SeaVenom
 * ⬛ Taurus

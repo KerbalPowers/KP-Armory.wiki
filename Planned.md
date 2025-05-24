@@ -47,7 +47,6 @@
 * ⬜ Raymar Naval Radar Bar :camera:
 * ⬜ Raymar Naval Radar Mushroom :camera:
 * ⬜ SPQ-9 Radome :camera:
-* ⬛ MR-123 fire-control radar (Better in DunaMoose Cold-War mod) :camera:
 * ⬛ GBU-39 (SDgB) :bomb: 
 * ⬛ GBU-24 Paveway II :bomb: 
 * 🟦 [Milik] GBU-28 Paveway III (Bunker Buster) :bomb:  
@@ -56,5 +55,6 @@
 * ⬛ Taurus
 * 🟨 Northrop SiAW 
 * 🟦 [SuperhappySquid] Battleship-Style Gun
+* 🟥 MR-123 fire-control radar (Better in DunaMoose Cold-War mod)
 * 🟥 Joint Strike Missile Angularised-Cross
 * 🟥 Starstreak

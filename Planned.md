@@ -33,6 +33,8 @@
 * 🟧 Raytheon Coyote (Low-Slow RIM) :rocket:
 * 🟧 MBDA MCdN(Euro Tomahawk) :rocket:
 * ⬛ IRIS-T(SAM) :rocket:
+* 🟦 [Milik Mesh] Hypersonic(Sn4G) :rocket: 
+* ⬛ Taurus :rocket: 
 * ⬜ KF51/Abrams X :shield:
 * ⬜ 20mm naval gun :shield:
 * ⬛ 200(or 105)mm Gun (OTO 127mm) :shield:
@@ -49,11 +51,9 @@
 * ⬜ SPQ-9 Radome :camera:
 * ⬛ GBU-39 (SDgB) :bomb: 
 * ⬛ GBU-24 Paveway II :bomb: 
-* 🟦 [Milik] GBU-28 Paveway III (Bunker Buster) :bomb:  
-* 🟦 [Milik] Hypersonic(Sn4G)
-* ⬛ SeaVenom
-* ⬛ Taurus
-* 🟨 Northrop SiAW 
+* 🟦 [Milik] GBU-28 Paveway III (Bunker Buster) :bomb: 
+* 🟨 Northrop SiAW :bomb: 
+* ⬛ SeaVenom :bomb: 
 * 🟦 [SuperhappySquid] Battleship-Style Gun
 * 🟥 MR-123 fire-control radar (Better in DunaMoose Cold-War mod)
 * 🟥 Joint Strike Missile Angularised-Cross

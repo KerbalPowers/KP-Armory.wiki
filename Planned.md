@@ -2,7 +2,7 @@
 
 🟥 No Longer Planned | ⬜ Definite | ⬛  Maybe
 
-:camera: Targeting Update | :shield: Armored Warfare Update | :rocket: Surface-Launch Update | :bomb: Bombing Update | ✈️ Cruise Missile Update
+📷 Targeting Update | 🛡️ Armored Warfare Update | 🚀 Surface-Launch Update | :bomb: Bombing Update | ✈️ Cruise Missile Update
 
 * ✅ Small Smoke Dispenser
 * ✅ [MiffedStarfish] Neolidas Microwave Turret
@@ -29,32 +29,33 @@
 * ✅ SUU-14x Bomblet Dispenser
 * ✅ [ChaoticProtocol] R7 Flogger Remesh
 * ✅ AIM-54 Remesh
-* ✅ Ballistics (GMLRS/HIMARS/PRSM) :rocket: 
-* 🟧 Raytheon Coyote (Low-Slow RIM) :rocket:
-* 🟧 MBDA MCdN(Euro Tomahawk) :rocket:
-* ⬛ IRIS-T(SAM) :rocket:
+* ✅ Ballistics (GMLRS/HIMARS/PRSM) 🚀
+* 🟧 Raytheon Coyote (Low-Slow RIM) 🚀
+* ⬛ IRIS-T(SAM) 🚀
+* ⬛ Have Dash II 🚀
 * 🟨 Northrop SiAW ✈️
 * 🟦 [Milik Mesh] Hypersonic(Sn4G) ✈️
 * ⬛ Taurus ✈️
 * ⬛ SeaVenom ✈️
-* ⬜ KF51/Abrams X :shield:
-* ⬜ 20mm naval gun :shield:
-* ⬛ 200(or 105)mm Gun (OTO 127mm) :shield:
-* 🟦 [Foran] Remote Weapon Stations :shield:
-* ⬛ AMOS/M113 Mortar (No BD code support) :shield:
-* ⬛ Archer SPG (No BD code support) :shield:
-* ⬛ 40mm Grenade Launcher :shield:
-* 🟧 OATS Low Profile Camera :camera:
-* ⬛ IRST Spinny pod :camera:
-* ⬜ APAR Locking Panel Replacement :camera:
-* ⬜ STIR Locking Turret Replacement :camera:
-* ⬜ Raymar Naval Radar Bar :camera:
-* ⬜ Raymar Naval Radar Mushroom :camera:
-* ⬜ SPQ-9 Radome :camera:
+* 🟧 MBDA MCdN(Euro Tomahawk) ✈️
+* ⬜ KF51/Abrams X 🛡️
+* ⬜ 20mm naval gun 🛡️
+* ⬛ 200(or 105)mm Gun (OTO 127mm) 🛡️
+* 🟦 [SuperhappySquid] Battleship-Style Gun 🛡️
+* 🟦 [Foran] Remote Weapon Stations 🛡️
+* ⬛ 40mm Grenade Launcher 🛡️
+* 🟧 OATS Low Profile Camera 📷
+* ⬛ IRST Spinny pod 📷
+* ⬜ APAR Locking Panel Replacement 📷
+* ⬜ STIR Locking Turret Replacement 📷
+* ⬜ Raymar Naval Radar Bar 📷
+* ⬜ Raymar Naval Radar Mushroom 📷
+* ⬜ SPQ-9 Radome 📷
 * ⬛ GBU-39 (SDgB) :bomb: 
 * ⬛ GBU-24 Paveway II :bomb: 
 * 🟦 [Milik] GBU-28 Paveway III (Bunker Buster) :bomb: 
-* 🟦 [SuperhappySquid] Battleship-Style Gun
+* ⬛ AMOS/M113 Mortar (No BD code support)
+* ⬛ Archer SPG (No BD code support)
 * 🟥 MR-123 fire-control radar (Better in DunaMoose Cold-War mod)
 * 🟥 Joint Strike Missile Angularised-Cross
 * 🟥 Starstreak

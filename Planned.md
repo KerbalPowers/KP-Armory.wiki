@@ -27,7 +27,7 @@
 * ✅ JDAM-ER
 * ✅ Snoop-R Radar (SMARTS replacement)
 * ✅ SUU-14x Bomblet Dispenser
-* ✅ [ChaoticProtocol] R7 Flogger Remesh
+* ✅ [ChaoticProtocol Texture] R7 Flogger Remesh
 * ✅ AIM-54 Remesh
 * ✅ Ballistics (GMLRS/HIMARS/PRSM) 🚀
 * 🟧 Raytheon Coyote (Low-Slow RIM) 🚀

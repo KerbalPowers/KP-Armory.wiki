@@ -2,7 +2,7 @@
 
 🟥 No Longer Planned | ⬜ Definite | ⬛  Maybe
 
-:camera: Targeting Update | :shield: Armored Warfare Update | :rocket: Surface-Launch Update | :bomb: Bombing Update
+:camera: Targeting Update | :shield: Armored Warfare Update | :rocket: Surface-Launch Update | :bomb: Bombing Update | :cruise_ship: Cruise Missile Update
 
 * ✅ Small Smoke Dispenser
 * ✅ [MiffedStarfish] Neolidas Microwave Turret
@@ -33,8 +33,10 @@
 * 🟧 Raytheon Coyote (Low-Slow RIM) :rocket:
 * 🟧 MBDA MCdN(Euro Tomahawk) :rocket:
 * ⬛ IRIS-T(SAM) :rocket:
-* 🟦 [Milik Mesh] Hypersonic(Sn4G) :rocket: 
-* ⬛ Taurus :rocket: 
+* 🟨 Northrop SiAW :cruise_ship:
+* 🟦 [Milik Mesh] Hypersonic(Sn4G) :cruise_ship:
+* ⬛ Taurus :cruise_ship:
+* ⬛ SeaVenom :cruise_ship:
 * ⬜ KF51/Abrams X :shield:
 * ⬜ 20mm naval gun :shield:
 * ⬛ 200(or 105)mm Gun (OTO 127mm) :shield:
@@ -52,8 +54,6 @@
 * ⬛ GBU-39 (SDgB) :bomb: 
 * ⬛ GBU-24 Paveway II :bomb: 
 * 🟦 [Milik] GBU-28 Paveway III (Bunker Buster) :bomb: 
-* 🟨 Northrop SiAW :bomb: 
-* ⬛ SeaVenom :bomb: 
 * 🟦 [SuperhappySquid] Battleship-Style Gun
 * 🟥 MR-123 fire-control radar (Better in DunaMoose Cold-War mod)
 * 🟥 Joint Strike Missile Angularised-Cross

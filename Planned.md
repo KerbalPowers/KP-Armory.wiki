@@ -53,7 +53,7 @@
 * ⬜ SPQ-9 Radome 📷
 * ⬛ GBU-39 (SDgB) :bomb: 
 * ⬛ GBU-24 Paveway II :bomb: 
-* 🟦 [Milik] GBU-28 Paveway III (Bunker Buster) :bomb: 
+* 🟦 [Milik Mesh] GBU-28 Paveway III (Bunker Buster) :bomb: 
 * ⬛ AMOS/M113 Mortar (No BD code support)
 * ⬛ Archer SPG (No BD code support)
 * 🟥 MR-123 fire-control radar (Better in DunaMoose Cold-War mod)

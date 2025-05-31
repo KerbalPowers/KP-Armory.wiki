@@ -34,7 +34,7 @@
 * ⬛ IRIS-T(SAM) 🚀
 * ⬛ Have Dash II 🚀
 * 🟨 Northrop SiAW ✈️
-* 🟦 [Milik Mesh] Hypersonic(Sn4G) ✈️
+* 🟨 [Milik Mesh] Hypersonic(Sn4G) ✈️
 * ⬛ Taurus ✈️
 * ⬛ SeaVenom ✈️
 * 🟧 MBDA MCdN(Euro Tomahawk) ✈️

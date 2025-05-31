@@ -32,7 +32,7 @@
 * ✅ Ballistics (GMLRS/HIMARS/PRSM) 🚀
 * 🟧 Raytheon Coyote (Low-Slow RIM) 🚀
 * ⬛ IRIS-T(SAM) 🚀
-* ⬛ Have Dash II 🚀
+* ⬛ Have Dash II ✈️
 * 🟨 Northrop SiAW ✈️
 * 🟨 [Milik Mesh] Hypersonic(Sn4G) ✈️
 * ⬛ Taurus ✈️

@@ -2,7 +2,7 @@
 
 🟥 No Longer Planned | ⬜ Definite | ⬛  Maybe
 
-📷 Targeting Update | 🛡️ Armored Warfare Update | 🚀 Surface-Launch Update | :bomb: Bombing Update | ✈️ Cruise Missile Update
+📷 Targeting Update | 🛡️ Armored Warfare Update | 🚀 Surface-Launch Update | :bomb: Bombers Update | :test_tube: Experimental Update
 
 * ✅ Small Smoke Dispenser
 * ✅ [MiffedStarfish] Neolidas Microwave Turret
@@ -31,14 +31,14 @@
 * ✅ AIM-54 Remesh
 * ✅ Ballistics (GMLRS/HIMARS/PRSM) 🚀
 * 🟧 Raytheon Coyote (Low-Slow RIM) 🚀
+* 🟧 MBDA MCdN(Euro Tomahawk) 🚀
 * ⬛ IRIS-T(SAM) 🚀
-* ⬛ Have Dash II ✈️
-* 🟨 Northrop SiAW ✈️
-* 🟨 [Milik Mesh] Hypersonic(Sn4G) ✈️
-* ⬛ Taurus ✈️
-* ⬛ SeaVenom ✈️
-* 🟧 MBDA MCdN(Euro Tomahawk) ✈️
-* ⬜ KF51/Abrams X 🛡️
+* 🟨 Northrop SiAW :test_tube:
+* 🟨 [Milik Mesh] Hypersonic(Sn4G) :test_tube:
+* ⬛ Have Dash II :test_tube:
+* ⬛ SeaVenom :test_tube:
+* ⬛ Japanese Naval Railgun :test_tube:
+* ⬛ KF51/Abrams X 🛡️
 * ⬜ 20mm naval gun 🛡️
 * ⬛ 200(or 105)mm Gun (OTO 127mm) 🛡️
 * 🟦 [SuperhappySquid] Battleship-Style Gun 🛡️
@@ -54,6 +54,7 @@
 * ⬛ GBU-39 (SDgB) :bomb: 
 * ⬛ GBU-24 Paveway II :bomb: 
 * 🟦 [Milik Mesh] GBU-28 Paveway III (Bunker Buster) :bomb: 
+* ⬛ Taurus
 * ⬛ AMOS/M113 Mortar (No BD code support)
 * ⬛ Archer SPG (No BD code support)
 * 🟥 MR-123 fire-control radar (Better in DunaMoose Cold-War mod)

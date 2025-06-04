@@ -31,7 +31,7 @@
 * ✅ AIM-54 Remesh
 * ✅ Ballistics (GMLRS/HIMARS/PRSM) 🚀
 * 🟧 Raytheon Coyote (Low-Slow RIM) 🚀
-* 🟧 MBDA MCdN(Euro Tomahawk) 🚀
+* 🟨 MBDA MdCN(Euro Tomahawk) 🚀
 * ⬛ IRIS-T(SAM) 🚀
 * 🟨 Northrop SiAW :test_tube:
 * 🟨 [Milik Mesh] Hypersonic(Sn4G) :test_tube:

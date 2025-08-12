@@ -30,6 +30,7 @@
 * ✅ AIM-54 Remesh
 * ✅ Ballistics (GMLRS/HIMARS/PRSM) 🚀
 * 🟧 Raytheon Coyote (Low-Slow RIM) 🚀
+* ⬛ Pars 3 LR 🚀
 * 🟨 MBDA MdCN(Euro Tomahawk) 🚀
 * ⬛ IRIS-T(SAM) 🚀
 * 🟨 Northrop SiAW :test_tube:

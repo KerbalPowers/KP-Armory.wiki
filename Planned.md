@@ -17,7 +17,7 @@
 * ✅ [MiffedStarfish] 155mm AGS
 * ✅ Mk141 Launch Tube
 * ✅ CUDA
-* ✅ Type-12/TAURUS/SCALP
+* ✅ SCALP / Storm Shadow
 * ✅ Brimstone
 * ✅ Hellfire (Slapchop) & Remesh
 * ✅ AIM120 Remesh
@@ -52,8 +52,9 @@
 * ⬜ Raymar Naval Radar Mushroom 📷
 * ⬜ SPQ-9 Radome 📷
 * ⬛ GBU-39 (SDgB) :bomb: 
-* ⬛ GBU-24 Paveway II :bomb: 
+* ⬛ GBU-24 Paveway II (mk82/mk83/mk84) :bomb: 
 * 🟦 [Milik Mesh] GBU-28 Paveway III (Bunker Buster) :bomb: 
+* 🟨 AGM-65/66(AASM Hammer)/67 Remesh :bomb:  
 * ⬛ Taurus
 * ⬛ AMOS/M113 Mortar (No BD code support)
 * ⬛ Archer SPG (No BD code support)

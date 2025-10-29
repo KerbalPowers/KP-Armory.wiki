@@ -40,7 +40,6 @@
 
 * 🟨 Northrop SiAW 🧪
 * 🟨 [Milik Mesh] Hypersonic(Sn4G) 🧪
-* ⬛ SeaVenom ⚓
 * ⬛ Have Dash II 🧪
 * ⬛ AIM-80 🧪
 
@@ -53,6 +52,7 @@
 ***
 
 * 🟧 Taurus 
+* ⬛ SeaVenom 
 
 ***
 

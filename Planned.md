@@ -87,8 +87,8 @@
 
 ***
 
-* ⬛ AMOS/M113 Mortar (No BD code support)
-* 🟥 MR-123 fire-control radar (Better in DunaMoose Cold-War mod)
+* ⬛ AMOS/M113 Mortar | No BD code support
+* 🟥 MR-123 fire-control radar | Better in DunaMoose Cold-War mod
 * 🟥 Joint Strike Missile Angularised-Cross
 * 🟥 Starstreak
-* 🟥 IRIS-T(SAM) 🚀 - Role Now Fulfilled by BDE set
+* 🟥 IRIS-T(SAM) 🚀 | Role Now Fulfilled by BDE set

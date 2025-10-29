@@ -2,7 +2,7 @@
 
 🟥 No Longer Planned | ⬜ Definite | ⬛  Maybe
 
-📷 Targeting Update | 🛡️ Armored Warfare Update | 🚀 Surface-Launch Update | :bomb: Bombers Update | :test_tube: Experimental Update
+📷 Targeting Update | 🛡️ Armored Warfare Update | 🚀 Surface-Launch Update | :bomb: Bombers Update | 🧪 Experimental Update |⚓ Naval II Update
 
 * ✅ Small Smoke Dispenser
 * ✅ [MiffedStarfish] Neolidas Microwave Turret
@@ -28,22 +28,34 @@
 * ✅ Snoop-R Radar (SMARTS replacement)
 * ✅ SUU-14x Bomblet Dispenser
 * ✅ AIM-54 Remesh
+
 * ✅ Ballistics (GMLRS/HIMARS/PRSM) 🚀
+* 🟨 MBDA MdCN(Euro Tomahawk) 🚀
 * 🟧 Raytheon Coyote (Low-Slow RIM) 🚀
 * ⬛ Pars 3 LR 🚀
-* 🟨 MBDA MdCN(Euro Tomahawk) 🚀
-* ⬛ IRIS-T(SAM) 🚀
-* 🟨 Northrop SiAW :test_tube:
-* 🟨 [Milik Mesh] Hypersonic(Sn4G) :test_tube:
-* ⬛ Have Dash II :test_tube:
-* ⬛ SeaVenom :test_tube:
-* ⬛ Japanese Naval Railgun :test_tube:
-* ⬛ KF51/Abrams X 🛡️
-* ⬜ 20mm naval gun 🛡️
-* ⬛ 200(or 105)mm Gun (OTO 127mm) 🛡️
-* 🟦 [SuperhappySquid] Battleship-Style Gun 🛡️
+
+* 🟨 Northrop SiAW 🧪
+* 🟨 [Milik Mesh] Hypersonic(Sn4G) 🧪
+* ⬛ SeaVenom ⚓
+* ⬛ Have Dash II 🧪
+* ⬛ AIM-80 🧪
+
+* ⬛ Apex Interceptor 🛰️ 
+* ⬛ Behring KKV 🛰️ 
+* ⬛ LMOP 🛰️  
+
+* 🟧 Taurus 
+
+* ⬛ Japanese Naval Railgun ⚓
+* ⬜ 20mm naval gun ⚓
+* ⬛ 200(or 105)mm Gun (OTO 127mm) ⚓
+* 🟦 [SuperhappySquid] Battleship-Style Gun ⚓
+
 * 🟦 [Foran] Remote Weapon Stations 🛡️
+* ⬛ RBS 17 Launcher 🛡️
+* ⬛ KF51/Abrams X 🛡️
 * ⬛ 40mm Grenade Launcher 🛡️
+
 * 🟧 OATS Low Profile Camera 📷
 * ⬛ IRST Spinny pod 📷
 * ⬜ APAR Locking Panel Replacement 📷
@@ -51,13 +63,14 @@
 * ⬜ Raymar Naval Radar Bar 📷
 * ⬜ Raymar Naval Radar Mushroom 📷
 * ⬜ SPQ-9 Radome 📷
-* ⬛ GBU-39 (SDgB) :bomb: 
-* ⬛ GBU-24 Paveway II (mk82/mk83/mk84) :bomb: 
-* 🟦 [Milik Mesh] GBU-28 Paveway III (Bunker Buster) :bomb: 
-* 🟨 AGM-65/66(AASM Hammer)/67 Remesh :bomb:  
-* ⬛ Taurus
+
+* ⬛ GBU-39 (SDgB) 💣
+* ⬛ GBU-24 Paveway II (mk82/mk83/mk84) 💣 
+* 🟦 [Milik Mesh] GBU-28 Paveway III (Bunker Buster) 💣
+* 🟨 AGM-65/66(AASM Hammer)/67 Remesh 💣  
+
 * ⬛ AMOS/M113 Mortar (No BD code support)
-* ⬛ Archer SPG (No BD code support)
 * 🟥 MR-123 fire-control radar (Better in DunaMoose Cold-War mod)
 * 🟥 Joint Strike Missile Angularised-Cross
 * 🟥 Starstreak
+* 🟥 IRIS-T(SAM) 🚀 - Role Now Fulfilled by BDE set

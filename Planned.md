@@ -38,33 +38,37 @@
 
 ***
 
-
 * 🟨 Northrop SiAW 🧪
 * 🟨 [Milik Mesh] Hypersonic(Sn4G) 🧪
 * ⬛ SeaVenom ⚓
 * ⬛ Have Dash II 🧪
 * ⬛ AIM-80 🧪
 
+***
 
 * ⬛ Apex Interceptor 🛰️ 
 * ⬛ Behring KKV 🛰️ 
 * ⬛ LMOP 🛰️  
 
+***
 
 * 🟧 Taurus 
 
+***
 
 * ⬛ Japanese Naval Railgun ⚓
 * ⬜ 20mm naval gun ⚓
 * ⬛ 200(or 105)mm Gun (OTO 127mm) ⚓
 * 🟦 [SuperhappySquid] Battleship-Style Gun ⚓
 
+***
 
 * 🟦 [Foran] Remote Weapon Stations 🛡️
 * ⬛ RBS 17 Launcher 🛡️
 * ⬛ KF51/Abrams X 🛡️
 * ⬛ 40mm Grenade Launcher 🛡️
 
+***
 
 * 🟧 OATS Low Profile Camera 📷
 * ⬛ IRST Spinny pod 📷
@@ -74,12 +78,14 @@
 * ⬜ Raymar Naval Radar Mushroom 📷
 * ⬜ SPQ-9 Radome 📷
 
+***
 
 * ⬛ GBU-39 (SDgB) 💣
 * ⬛ GBU-24 Paveway II (mk82/mk83/mk84) 💣 
 * 🟦 [Milik Mesh] GBU-28 Paveway III (Bunker Buster) 💣
 * 🟨 AGM-65/66(AASM Hammer)/67 Remesh 💣  
 
+***
 
 * ⬛ AMOS/M113 Mortar (No BD code support)
 * 🟥 MR-123 fire-control radar (Better in DunaMoose Cold-War mod)

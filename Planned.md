@@ -57,14 +57,14 @@
 ***
 
 * ⬛ Japanese Naval Railgun ⚓
-* ⬜ 20mm naval gun ⚓
 * ⬛ 200(or 105)mm Gun (OTO 127mm) ⚓
+* ⬜ 20mm naval gun ⚓
 * 🟦 [SuperhappySquid] Battleship-Style Gun ⚓
 
 ***
 
 * 🟦 [Foran] Remote Weapon Stations 🛡️
-* ⬛ RBS 17 Launcher 🛡️
+* 🟧 RBS 17 Launcher 🛡️
 * ⬛ KF51/Abrams X 🛡️
 * ⬛ 40mm Grenade Launcher 🛡️
 

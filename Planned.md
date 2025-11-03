@@ -2,7 +2,7 @@
 
 🟥 No Longer Planned | ⬜ Definite | ⬛  Maybe
 
-📷 Targeting Update | 🛡️ Armored Warfare Update | 🚀 Surface-Launch Update | :bomb: Bombers Update | 🧪 Experimental Update |⚓ Naval II Update
+📷 Targeting Update | 🛡️ Armored Warfare Update | 🚀 Surface-Launch Update | :bomb: Bombers Update | 🧪 Experimental Update |⚓ Naval II Update | 🎯 Ground Pounders
 
 * ✅ Small Smoke Dispenser
 * ✅ [MiffedStarfish] Neolidas Microwave Turret
@@ -38,7 +38,6 @@
 
 ***
 
-* 🟨 Northrop SiAW 🧪
 * 🟨 [Milik Mesh] Hypersonic(Sn4G) 🧪
 * ⬛ Have Dash II 🧪
 * ⬛ AIM-80 🧪
@@ -51,8 +50,10 @@
 
 ***
 
-* 🟧 Taurus 
-* ⬛ SeaVenom 
+* 🟨 Northrop SiAW 🎯
+* 🟨 HARM Remodel 🎯
+* 🟧 Taurus 🎯
+* ⬛ SeaVenom 🎯
 
 ***
 

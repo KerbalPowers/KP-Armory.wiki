@@ -51,9 +51,9 @@
 ***
 
 * 🟨 Northrop SiAW 🎯
-* 🟨 HARM Remodel 🎯
+* ✅ HARM Remodel 🎯
 * 🟧 Taurus 🎯
-* ⬛ SeaVenom 🎯
+* 🟧 SeaVenom 🎯
 
 ***
 
@@ -81,8 +81,8 @@
 
 ***
 
-* ⬛ GBU-39 (SDgB) 💣
-* ⬛ GBU-24 Paveway II (mk82/mk83/mk84) 💣 
+* 🟧 GBU-39 (SDgB) 💣
+* 🟧 GBU-24 Paveway II (mk82/mk83/mk84) 💣 
 * 🟦 [Milik Mesh] GBU-28 Paveway III (Bunker Buster) 💣
 * 🟨 AGM-65/66(AASM Hammer)/67 Remesh 💣  
 

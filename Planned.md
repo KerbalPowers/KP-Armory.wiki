@@ -61,6 +61,9 @@
 * ⬛ 200(or 105)mm Gun (OTO 127mm) ⚓
 * ⬜ 20mm naval gun ⚓
 * 🟦 [SuperhappySquid] Battleship-Style Gun ⚓
+* 🟦 RIM-66 Remodel ⚓
+* 🟦 RIM-174 Remodel ⚓
+* 🟦 AIM-174 Gunslinger ⚓
 
 ***
 

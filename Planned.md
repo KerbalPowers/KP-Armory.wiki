@@ -61,26 +61,24 @@
 * ⬛ 200(or 105)mm Gun (OTO 127mm) ⚓
 * ⬜ 20mm naval gun ⚓
 * 🟦 [SuperhappySquid] Battleship-Style Gun ⚓
-* 🟦 RIM-66 Remodel ⚓
-* 🟦 RIM-174 Remodel ⚓
-* 🟦 AIM-174 Gunslinger ⚓
 
 ***
 
 * 🟦 [Foran] Remote Weapon Stations 🛡️
 * 🟧 RBS 17 Launcher 🛡️
-* ⬛ KF51/Abrams X 🛡️
-* ⬛ 40mm Grenade Launcher 🛡️
+* ⬛ KF51 Turret 🛡️
+* ⬛ AMOS/M113 Mortar 🛡️ | No BD code support
 
 ***
 
 * 🟧 OATS Low Profile Camera 📷
 * ⬛ IRST Spinny pod 📷
-* ⬜ APAR Locking Panel Replacement 📷
+* 🟨 APAR Locking Panel Replacement 📷
 * ⬜ STIR Locking Turret Replacement 📷
 * ⬜ Raymar Naval Radar Bar 📷
 * ⬜ Raymar Naval Radar Mushroom 📷
 * ⬜ SPQ-9 Radome 📷
+* ⬛ MR-123 fire-control radar
 
 ***
 
@@ -91,8 +89,6 @@
 
 ***
 
-* ⬛ AMOS/M113 Mortar | No BD code support
-* 🟥 MR-123 fire-control radar | Better in DunaMoose Cold-War mod
 * 🟥 Joint Strike Missile Angularised-Cross
 * 🟥 Starstreak
 * 🟥 IRIS-T(SAM) 🚀 | Role Now Fulfilled by BDE set

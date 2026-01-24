@@ -4,7 +4,6 @@
 
 📷 Targeting Update | 🛡️ Armored Warfare Update | 🚀 Surface-Launch Update | :bomb: Bombers Update | 🧪 Experimental Update |⚓ Naval II Update | 🎯 Ground Pounders
 
-* ✅ Small Smoke Dispenser
 * ✅ [MiffedStarfish] Neolidas Microwave Turret
 * ✅ [MiffedStarfish] Esperieye AEW&C radar(Erieeye)
 * ✅ [MiffedStarfish] SIMPSON Bubble Radar
@@ -19,15 +18,12 @@
 * ✅ CUDA
 * ✅ SCALP / Storm Shadow
 * ✅ Brimstone
-* ✅ Hellfire (Slapchop) & Remesh
-* ✅ AIM120 Remesh
 * ✅ Meteor
 * ✅ GBU-69/SPEAR-3 Glide
 * ✅ ASRAAM
 * ✅ JDAM-ER
 * ✅ Snoop-R Radar (SMARTS replacement)
 * ✅ SUU-14x Bomblet Dispenser
-* ✅ AIM-54 Remesh
 
 ***
 
@@ -51,7 +47,6 @@
 ***
 
 * 🟨 Northrop SiAW 🎯
-* ✅ HARM Remodel 🎯
 * 🟧 Taurus 🎯
 * 🟧 SeaVenom 🎯
 
@@ -67,7 +62,7 @@
 * 🟦 [Foran] Remote Weapon Stations 🛡️
 * 🟧 RBS 17 Launcher 🛡️
 * ⬛ KF51 Turret 🛡️
-* ⬛ AMOS/M113 Mortar 🛡️ | No BD code support
+* ⬛ AMOS Mortar 🛡️ | No BD code support
 
 ***
 
@@ -85,7 +80,6 @@
 * 🟧 GBU-39 (SDgB) 💣
 * 🟧 GBU-24 Paveway II (mk82/mk83/mk84) 💣 
 * 🟦 [Milik Mesh] GBU-28 Paveway III (Bunker Buster) 💣
-* 🟨 AGM-65/66(AASM Hammer)/67 Remesh 💣  
 
 ***
 

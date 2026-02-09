@@ -56,7 +56,7 @@
 * ⬛ 200(or 105)mm Gun (OTO 127mm) ⚓
 * ⬜ 20mm naval gun ⚓
 * 🟦 [SuperhappySquid] Battleship-Style Gun ⚓
-* 🟦 [MiffedStarfish] Wyrmflame Laser System
+* 🟦 [MiffedStarfish] Wyrmflame Laser System ⚓
 
 ***
 

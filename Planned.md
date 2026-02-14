@@ -54,7 +54,8 @@
 
 * ⬛ Japanese Naval Railgun ⚓
 * ⬛ 200(or 105)mm Gun (OTO 127mm) ⚓
-* ⬜ 20mm naval gun ⚓
+* ⬜ 25mm Typhoon naval gun ⚓
+* ⬜ 20mm Searanger naval gun ⚓
 * 🟦 [SuperhappySquid] Battleship-Style Gun ⚓
 * 🟦 [MiffedStarfish] Wyrmflame Laser System ⚓
 

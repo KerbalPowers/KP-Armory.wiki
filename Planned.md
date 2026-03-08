@@ -70,8 +70,8 @@
 
 * 🟧 OATS Low Profile Camera 📷
 * ⬛ IRST Spinny pod 📷
-* 🟨 APAR Locking Panel Replacement 📷
-* ⬜ STIR Locking Turret Replacement 📷
+* ✅ APAR Locking Panel Replacement 📷
+* ✅ STIR Locking Turret Replacement 📷
 * ⬜ Raymar Naval Radar Bar 📷
 * ⬜ Raymar Naval Radar Mushroom 📷
 * ⬜ SPQ-9 Radome 📷

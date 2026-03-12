@@ -71,11 +71,21 @@
 * 🟧 OATS Low Profile Camera 📷
 * ⬛ IRST Spinny pod 📷
 * ✅ APAR Locking Panel Replacement 📷
-* ✅ STIR Locking Turret Replacement 📷
-* ⬜ Raymar Naval Radar Bar 📷
-* ⬜ Raymar Naval Radar Mushroom 📷
-* ⬜ SPQ-9 Radome 📷
-* ⬛ MR-123 fire-control radar
+* ✅ Searfrie Locking Panel 📷
+* ⬛ STIR-Mini Locking Turret 📷
+* ⬛ STIR Locking Turret Replacement 📷
+* ⬛ MR-123 fire-control radar 📷
+* 🟧 Marine Radar Bar 📷
+* 🟨 Raymar Marine Radar Bar 📷
+* 🟨 Raymar Marine Radar 📷
+* 🟧 Domed Marine Radar 📷
+* 🟧 SPQ-9 Marine Radar 📷
+* 🟧 Medium Detection Radar 📷
+* 🟧 Large Detection Radar 📷
+* 🟧 SNOOP-M Radar 📷
+* 🟧 SNOOP-L Radar 📷
+* 🟨 Hercules Radar 📷
+* 🟨 Longbow Radar 📷
 
 ***
 

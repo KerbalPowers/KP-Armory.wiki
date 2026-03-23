@@ -70,8 +70,8 @@
 
 * 🟧 OATS Low Profile Camera 📷
 * ⬛ IRST Spinny pod 📷
-* ✅ APAR Locking Panel Replacement 📷
-* ✅ Searfrie Locking Panel 📷
+* ✅ APAHR Locking Panel Replacement(APAR) 📷
+* ✅ ANEAR Locking Panel(Seafire) 📷
 * ⬛ STIR-Mini Locking Turret 📷
 * ⬛ STIR Locking Turret Replacement 📷
 * ⬛ MR-123 fire-control radar 📷
@@ -85,7 +85,7 @@
 * 🟧 SNOOP-M Radar 📷
 * 🟧 SNOOP-L Radar 📷
 * 🟨 Hercules Radar 📷
-* 🟨 Longbow Radar 📷
+* ✅ Longbow Radar 📷
 
 ***
 

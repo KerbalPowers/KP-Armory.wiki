@@ -30,11 +30,12 @@
 * ✅ Ballistics (GMLRS/HIMARS/PRSM) 🚀
 * 🟨 MBDA MdCN(Euro Tomahawk) 🚀
 * 🟧 Raytheon Coyote (Low-Slow RIM) 🚀
-* ⬛ Pars 3 LR 🚀
 
 ***
 
 * 🟨 [Milik Mesh] Hypersonic(Sn4G) 🧪
+* ⬛ Comache Chaingun 🧪
+* ⬛ SRS Mun ERAAM 🧪
 * ⬛ Have Dash II 🧪
 * ⬛ AIM-80 🧪
 
@@ -49,12 +50,15 @@
 * 🟨 Northrop SiAW 🎯
 * 🟧 Taurus 🎯
 * 🟧 SeaVenom 🎯
+* ⬛ Pars 3 LR 🎯
 
 ***
 
 * ⬛ Japanese Naval Railgun ⚓
-* ⬛ 200(or 105)mm Gun (OTO 127mm) ⚓
 * ⬜ 20mm Searanger naval gun ⚓
+* ⬛ 100mm Gun (OTO 127mm) ⚓
+* ⬛ 203mm Gun (UK Mk8 155mm Prototype) ⚓
+* ⬛ Mk70 LGS 406mm Gun (Teton) ⚓
 * 🟦 [MiffedStarfish] 25mm Typhoon naval gun ⚓
 * 🟦 [SuperhappySquid] Battleship-Style Gun ⚓
 * 🟦 [MiffedStarfish] Wyrmflame Laser System ⚓

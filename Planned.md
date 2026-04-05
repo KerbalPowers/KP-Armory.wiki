@@ -50,15 +50,15 @@
 * 🟨 Northrop SiAW 🎯
 * 🟧 Taurus 🎯
 * 🟧 SeaVenom 🎯
-* ⬛ Pars 3 LR 🎯
+* 🟧 Pars 3 LR 🎯
 
 ***
 
 * ⬛ Japanese Naval Railgun ⚓
 * ⬜ 20mm Searanger naval gun ⚓
-* ⬛ 100mm Gun (OTO 127mm) ⚓
-* ⬛ 203mm Gun (UK Mk8 155mm Prototype) ⚓
-* ⬛ Mk70 LGS 406mm Gun (Teton) ⚓
+* 🟧 100mm Gun (OTO 127mm) ⚓
+* 🟧 203mm Gun (UK Mk8 155mm Prototype) ⚓
+* 🟧 Mk70 LGS 406mm Gun (Teton) ⚓
 * 🟦 [MiffedStarfish] 25mm Typhoon naval gun ⚓
 * 🟦 [SuperhappySquid] Battleship-Style Gun ⚓
 * 🟦 [MiffedStarfish] Wyrmflame Laser System ⚓

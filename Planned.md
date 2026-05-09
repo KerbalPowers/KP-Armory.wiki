@@ -90,6 +90,7 @@
 * 🟧 SNOOP-L Radar 📷
 * 🟨 Hercules Radar 📷
 * ✅ Longbow Radar 📷
+* 🟧 JSTARS Radar 📷
 
 ***
 

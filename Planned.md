@@ -62,6 +62,7 @@
 * 🟦 [MiffedStarfish] 25mm Typhoon naval gun ⚓
 * 🟦 [SuperhappySquid] Battleship-Style Gun ⚓
 * 🟦 [MiffedStarfish] Wyrmflame Laser System ⚓
+* 🟦 [MiffedStarfish] Sonobuoy ⚓
 
 ***
 

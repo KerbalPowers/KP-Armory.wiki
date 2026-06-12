@@ -29,6 +29,8 @@
 
 * ✅ Ballistics (GMLRS/HIMARS/PRSM) 🚀
 * 🟨 MBDA MdCN(Euro Tomahawk) 🚀
+* 🟦 [MiffedStarfish] MBDA Aster 30 🚀
+* ⬛ MBDA Aquila 🚀
 * 🟧 Raytheon Coyote (Low-Slow RIM) 🚀
 
 ***

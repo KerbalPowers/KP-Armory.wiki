@@ -2,7 +2,7 @@
 
 🟥 No Longer Planned | ⬜ Definite | ⬛  Maybe
 
-📷 Targeting Update | 🛡️ Armored Warfare Update | 🚀 Surface-Launch Update | :bomb: Bombers Update | 🧪 Experimental Update |⚓ Naval II Update | 🎯 Ground Pounders
+📷 Targeting Update | 🛡️ Armored Warfare Update | 🚀 Surface-Launch Update | :bomb: Bombers Update | 🧪 Experimental Update |⚓ Naval II Update | 🚢 Naval III Update | 🎯 Ground Pounders
 
 * ✅ [MiffedStarfish] Neolidas Microwave Turret
 * ✅ [MiffedStarfish] Esperieye AEW&C radar(Erieeye)
@@ -32,6 +32,7 @@
 * 🟦 [MiffedStarfish] MBDA Aster 30 🚀
 * ⬛ MBDA Aquila 🚀
 * 🟧 Raytheon Coyote (Low-Slow RIM) 🚀
+* 🟧 Raytheon Coyote (Lower-Slower RIM) 🚀
 
 ***
 
@@ -39,13 +40,14 @@
 * ⬛ Comache Chaingun 🧪
 * ⬛ SRS Mun ERAAM 🧪
 * ⬛ Have Dash II 🧪
-* ⬛ AIM-80 🧪
 
 ***
 
-* ⬛ Apex Interceptor 🛰️ 
-* ⬛ Behring KKV 🛰️ 
-* ⬛ LMOP 🛰️  
+* ⬛ OIM-11 Apoapsis 🛰️
+* ⬛ OIM-80 Behring 🛰️
+* ⬛ OIM-145 Kessler 🛰️
+* ⬛ LMOP 🛰️
+* ⬛ Phased Array Laser 🛰️
 
 ***
 
@@ -56,15 +58,26 @@
 
 ***
 
-* ⬛ Japanese Naval Railgun ⚓
-* ⬜ 20mm Searanger naval gun ⚓
-* 🟧 100mm Gun (OTO 127mm) ⚓
-* 🟧 203mm Gun (UK Mk8 155mm Prototype) ⚓
-* 🟧 Mk70 LGS 406mm Gun (Teton) ⚓
-* 🟦 [MiffedStarfish] 25mm Typhoon naval gun ⚓
-* 🟦 [SuperhappySquid] Battleship-Style Gun ⚓
-* 🟦 [MiffedStarfish] Wyrmflame Laser System ⚓
-* 🟦 [MiffedStarfish] Sonobuoy ⚓
+* 🟦🟨 [MiffedStarfish] 25mm Typhoon naval gun ⚓
+* 🟦🟨 [MiffedStarfish] Wyrmflame Laser System ⚓
+* 🟦🟨 [MiffedStarfish] Sonobuoy & Sonobuoy Dispenser ⚓
+* 🟦🟨 [MiffedStarfish] Phalanx CIWS ⚓
+* 🟦🟨 [MiffedStarfish] RAM launcher ⚓
+* 🟦🟨 [MiffedStarfish] SeaRAM launcher ⚓
+* 🟦🟨 [MiffedStarfish] Mk41 VLS ⚓
+* 🟦🟨 [MiffedStarfish] Mk57 VLS ⚓
+
+
+***
+
+* ⬛ Japanese Naval Railgun 🚢
+* ⬜ 20mm Searanger naval gun 🚢
+* 🟧 100mm Gun (OTO 127mm) 🚢
+* 🟧 203mm Gun (UK Mk8 155mm Prototype) 🚢
+* 🟧 Mk70 LGS 406mm Gun (Teton) 🚢
+* 🟦 [SuperhappySquid] Battleship-Style Gun 🚢
+* 🟦🟨 [MiffedStarfish] SEWIP Block 3
+* ⬛ MASS Decoy System 🚢
 
 ***
 
@@ -76,7 +89,11 @@
 ***
 
 * 🟧 OATS Low Profile Camera 📷
+* 🟧 FLY Fixed Perspective Camera 📷
 * ⬛ IRST Spinny pod 📷
+
+***
+
 * ✅ APAHR Locking Panel Replacement(APAR) 📷
 * ✅ ANEAR Locking Panel(Seafire) 📷
 * ⬛ STIR-Mini Locking Turret 📷

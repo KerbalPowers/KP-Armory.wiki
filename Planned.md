@@ -82,7 +82,6 @@
 ***
 
 * 🟦 [Foran] Remote Weapon Stations 🛡️
-* 🟧 RBS 17 Launcher 🛡️
 * ⬛ KF51 Turret 🛡️
 * ⬛ AMOS Mortar 🛡️ | No BD code support
 

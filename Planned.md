@@ -87,9 +87,9 @@
 
 ***
 
-* 🟧 OATS Low Profile Camera 📷
-* 🟧 FLY Fixed Perspective Camera 📷
-* ⬛ IRST Spinny pod 📷
+* 🟧 OATS Low Profile Camera 
+* 🟧 FLY Fixed Perspective Camera 
+* ⬛ IRST Spinny pod 
 
 ***
 
@@ -108,6 +108,7 @@
 * 🟧 SNOOP-M Radar 📷
 * 🟧 SNOOP-L Radar 📷
 * 🟨 Hercules Radar 📷
+* 🟨 NOTICE Phased Detection Array 📷
 * ✅ Longbow Radar 📷
 * ✅ JSTARS Radar 📷
 

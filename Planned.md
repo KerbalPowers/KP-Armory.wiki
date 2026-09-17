@@ -38,7 +38,7 @@
 
 * 🟨 [Milik Mesh] Hypersonic(Sn4G) 🧪
 * ⬛ Comache Chaingun 🧪
-* ⬛ SRS Mun ERAAM 🧪
+* 🟧 SRS Mun LRAAM 🧪
 * ⬛ Have Dash II 🧪
 
 ***

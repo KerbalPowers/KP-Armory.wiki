@@ -105,7 +105,7 @@
 * 🟧 SPQ-9 Marine Radar 📷
 * 🟧 Medium Detection Radar 📷
 * 🟧 Large Detection Radar 📷
-* ⬛ SNOOP-M Radar 📷
+* 🟧 SNOOP-M Radar 📷
 * 🟧 SNOOP-L Radar 📷
 * 🟨 Hercules Radar 📷
 * 🟨 NOTICE Phased Detection Array 📷

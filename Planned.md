@@ -98,15 +98,16 @@
 * ⬛ STIR-Mini Locking Turret 📷
 * ⬛ STIR Locking Turret Replacement 📷
 * ⬛ MR-123 fire-control radar 📷
-* 🟨 Marine Radar Bar 📷
-* 🟨 Raymar Marine Radar Bar 📷
+* 🟨 Smart Radar Bar 📷
+* 🟨 Skyshield Radar Bar 📷
+* 🟨 Raymar Radar Bar 📷
 * 🟨 Raymar Marine Radar 📷
 * 🟧 Domed Marine Radar 📷
 * 🟧 SPQ-9 Marine Radar 📷
 * 🟧 Medium Detection Radar 📷
 * 🟧 Large Detection Radar 📷
 * 🟧 SNOOP-M Radar 📷
-* 🟧 SNOOP-L Radar 📷
+* 🟨 SNOOP-L Radar 📷
 * 🟨 Hercules Radar 📷
 * 🟨 NOTICE Phased Detection Array 📷
 * ✅ Longbow Radar 📷

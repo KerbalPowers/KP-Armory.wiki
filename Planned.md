@@ -76,8 +76,8 @@
 * 🟧 203mm Gun (UK Mk8 155mm Prototype) 🚢
 * 🟧 Mk70 LGS 406mm Gun (Teton) 🚢
 * 🟦 [SuperhappySquid] Battleship-Style Gun 🚢
-* 🟦🟨 [MiffedStarfish] SEWIP Block 3
-* ⬛ MASS Decoy System 🚢
+* 🟦🟨 [MiffedStarfish] SEWIP Block 3 🚢
+* 🟧 MASS Decoy System 🚢
 
 ***
 

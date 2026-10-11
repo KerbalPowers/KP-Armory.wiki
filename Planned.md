@@ -95,10 +95,10 @@
 
 * ✅ APAHR Locking Panel Replacement(APAR) 📷
 * ✅ ANEAR Locking Panel(Seafire) 📷
-* ⬛ STIR-Mini Locking Turret 📷
-* ⬛ STIR Locking Turret Replacement 📷
-* ⬛ MR-123 fire-control radar 📷
-* 🟨 Smart Radar Bar 📷
+* ⬛ Skyranger 0.6m Mk2 Fire-Control Radar 📷
+* ⬛ STIR 1.2m Mk2 Fire-Control Radar 📷
+* ⬛ NA 30s 1.8m Mk2  Fire-Control Radar 📷
+* ⬛ STIR 2.4m Fire-Control Radar 📷
 * 🟨 Skyshield Radar Bar 📷
 * 🟨 Raymar Radar Bar 📷
 * 🟨 Raymar Marine Radar 📷

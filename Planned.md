@@ -95,10 +95,10 @@
 
 * ✅ APAHR Locking Panel Replacement(APAR) 📷
 * ✅ ANEAR Locking Panel(Seafire) 📷
-* ⬛ Skyranger 0.6m Mk2 Fire-Control Radar 📷
-* ⬛ STIR 1.2m Mk2 Fire-Control Radar 📷
-* ⬛ NA 30s 1.8m Mk2  Fire-Control Radar 📷
-* ⬛ STIR 2.4m Fire-Control Radar 📷
+* 🟧 Skyranger 0.6m Mk2 Fire-Control Radar 📷
+* 🟧 STIR 1.2m Mk2 Fire-Control Radar 📷
+* 🟦 [MiffedStarfish] NA 30s 1.8m Mk2  Fire-Control Radar 📷
+* 🟧 STIR 2.4m Fire-Control Radar 📷
 * 🟨 Skyshield Radar Bar 📷
 * 🟨 Raymar Radar Bar 📷
 * 🟨 Raymar Marine Radar 📷
@@ -107,7 +107,7 @@
 * 🟧 Medium Detection Radar 📷
 * 🟧 Large Detection Radar 📷
 * 🟧 SNOOP-M Radar 📷
-* 🟨 SNOOP-L Radar 📷
+* 🟧 SNOOP-L Radar 📷
 * 🟨 Hercules Radar 📷
 * 🟨 NOTICE Phased Detection Array 📷
 * ✅ Longbow Radar 📷

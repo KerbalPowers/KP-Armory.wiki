@@ -36,9 +36,10 @@
 
 ***
 
-* 🟨 [Milik Mesh] Hypersonic(Sn4G) 🧪
+* 🟦🟨 [Milik Mesh] Hypersonic(ASn4G) 🧪
 * ⬛ Comache Chaingun 🧪
-* 🟧 SRS Mun LRAAM 🧪
+* 🟨 SRS Mun LRAAM 🧪
+* 🟨 SRS MunShot LRSAM 🧪
 * ⬛ Have Dash II 🧪
 
 ***

@@ -29,7 +29,7 @@
 
 * ✅ Ballistics (GMLRS/HIMARS/PRSM) 🚀
 * 🟨 MBDA MdCN(Euro Tomahawk) 🚀
-* 🟦 [MiffedStarfish] MBDA Aster 30 🚀
+* 🟦🟧 [MiffedStarfish] MBDA Aster 30 🚀
 * ⬛ MBDA Aquila 🚀
 * 🟧 Raytheon Coyote (Low-Slow RIM) 🚀
 * 🟧 Raytheon Coyote (Lower-Slower RIM) 🚀
@@ -98,7 +98,7 @@
 * ✅ ANEAR Locking Panel(Seafire) 📷
 * 🟧 Skyranger 0.6m Mk2 Fire-Control Radar 📷
 * 🟧 STIR 1.2m Mk2 Fire-Control Radar 📷
-* 🟦 [MiffedStarfish] NA 30s 1.8m Mk2  Fire-Control Radar 📷
+* 🟦🟧 [MiffedStarfish] NA 30s 1.8m Mk2  Fire-Control Radar 📷
 * 🟧 STIR 2.4m Fire-Control Radar 📷
 * 🟨 Skyshield Radar Bar 📷
 * 🟨 Raymar Radar Bar 📷
@@ -118,7 +118,7 @@
 
 * 🟧 GBU-39 (SDgB) 💣
 * 🟧 GBU-24 Paveway II (mk82/mk83/mk84) 💣 
-* 🟦 [Milik Mesh] GBU-28 Paveway III (Bunker Buster) 💣
+* 🟦🟧 [Milik Mesh] GBU-28 Paveway III (Bunker Buster) 💣
 
 ***
 

@@ -109,7 +109,7 @@
 * 🟧 Large Detection Radar 📷
 * 🟧 SNOOP-M Radar 📷
 * 🟧 SNOOP-L Radar 📷
-* 🟨 Hercules Radar 📷
+* ✅ Akulon Radar 📷
 * ✅ NOTICE Phased Detection Array 📷
 * ✅ Longbow Radar 📷
 * ✅ JSTARS Radar 📷

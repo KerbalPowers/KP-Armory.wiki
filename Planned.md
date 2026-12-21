@@ -100,8 +100,8 @@
 * 🟧 STIR 1.2m Mk2 Fire-Control Radar 📷
 * 🟦🟧 [MiffedStarfish] NA 30s 1.8m Mk2  Fire-Control Radar 📷
 * 🟧 STIR 2.4m Fire-Control Radar 📷
-* 🟨 Skyshield Radar Bar 📷
-* 🟨 Raymar Radar Bar 📷
+* ✅ Skyshield Radar Bar 📷
+* ✅ Raymar Radar Bar 📷
 * 🟨 Raymar Marine Radar 📷
 * 🟧 Domed Marine Radar 📷
 * 🟧 SPQ-9 Marine Radar 📷
